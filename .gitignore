@@ -1,0 +1,57 @@
+# Visual Studio / .NET
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+bin/
+obj/
+packages/
+*.nupkg
+*.snupkg
+
+# Build outputs
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# NuGet
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# SQLite databases (dados locais)
+*.db
+*.sqlite
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+logs/
+
+# Environment / secrets
+*.env
+*.env.local
+appsettings.Development.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# WebDriver / runtime
+chromedriver.exe
+msedgedriver.exe
+
+# Temp
+temp/
+tmp/
