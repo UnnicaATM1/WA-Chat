@@ -1,0 +1,7 @@
+node_modules/
+*.png
+*.db
+verify-all.js
+.DS_Store
+dist/
+out/
